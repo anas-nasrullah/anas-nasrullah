@@ -11,14 +11,14 @@ I started by reconciling daily payments at a medical practice. Today I build PHP
 
 ### [Net income forecasting for a medical practice](https://anasnasrullah.my.id/proyek.php?slug=prediksi-pendapatan-praktik-mandiri)
 
-I built a financial reporting application and used 49 months of records to model monthly net income. The multiple linear regression model uses patient visits, operating expenses, and days open.
+I built a financial reporting application that uses multiple linear regression to estimate monthly net income from patient visits, operating expenses, and days open. I checked the Python calculations against RapidMiner.
 
 | Evaluation | Mean absolute percentage error |
 | --- | ---: |
 | Published model fitted to all 49 months | 7.88% |
-| Follow-up test on the last 12 months using actual input values | 13.83% |
+| Follow-up study with 52 months of records, tested on the final 12 months using observed inputs | 13.83% |
 
-The second test assumes the month's visits, expenses, and days open are known. Forecasting those inputs in advance introduces additional uncertainty.
+These figures answer different questions. The first measures fit to historical records. The second measures performance on held-out months with known inputs. Forecasting the inputs adds uncertainty.
 
 [Read the RABIT article](https://jurnal.univrab.ac.id/index.php/rabit/article/view/8365/3446) · Python, RapidMiner, PHP, MySQL
 
@@ -28,7 +28,7 @@ I expanded the finance application to connect registration, consultations, presc
 
 One reporting problem involved patients who registered before a shift change and paid afterward. I assigned revenue to the registration shift while preserving the payment time for cash reconciliation.
 
-PHP, MySQL, Docker, Python
+**Stack** · PHP, MySQL, Docker, Python
 
 ## More projects
 
@@ -39,4 +39,6 @@ PHP, MySQL, Docker, Python
 | [WhatsApp automation](https://anasnasrullah.my.id/proyek.php?slug=whatsapp-n8n) | An n8n workflow that routes text and images from WAHA and looks up answers in SQL. |
 | [Dell OptiPlex home server](https://anasnasrullah.my.id/proyek.php?slug=server-dell) | A Proxmox host running Debian and Docker for my portfolio, databases, and automation workflows. |
 
-The case studies include interactive examples so visitors can explore the workflows without access to internal systems.
+## Get in touch
+
+For interviews or project inquiries, [contact me through my portfolio](https://anasnasrullah.my.id/#kontak). You can also [try the interactive demos](https://anasnasrullah.my.id/#proyek) using sample data.
